@@ -1,5 +1,6 @@
 #pragma once
 #include"Foundation.h"
+#include"PLC.h"
 
 class Enemy
 {
@@ -19,7 +20,7 @@ public:
 	void Init
 	(int x, int y,
 		int vX, int vY, int r,int hp);
-	void Update();//毎フレーム呼び出し
+	void Update(PLC player);//毎フレーム呼び出し
 	void Draw();//描画
 
 	void SetVel(int x, int y);

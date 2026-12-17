@@ -142,6 +142,7 @@
   <ItemGroup>
     <ClInclude Include="Field.h" />
     <ClInclude Include="Foundation.h" />
+    <ClInclude Include="image.h" />
     <ClInclude Include="エネミー.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

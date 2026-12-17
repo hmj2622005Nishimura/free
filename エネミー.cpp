@@ -21,10 +21,29 @@ void Enemy::Init
 	rad = r;
 }
 
-void Enemy::Update()
+void Enemy::Update(PLC player)
 {
-	posi.x += velo.x;
-	posi.y += velo.y;
+	if (player.GetPosi().x > posi.x)
+	{
+		posi.x += velo.x;
+	}
+	if (player.GetPosi().x < posi.x)
+	{
+		posi.x -= velo.x;
+	}
+	if (player.GetPosi().y > posi.y)
+	{
+		posi.y += velo.y;
+	}
+	if (player.GetPosi().y > posi.y)
+	{
+		posi.y -= velo.y;
+	}
+}
+
+void Enemy::Draw()
+{
+
 }
 
 void Enemy::SetVel(int x, int y)
